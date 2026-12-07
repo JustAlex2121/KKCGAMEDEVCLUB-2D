@@ -1,6 +1,7 @@
-using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 
 public class GameManager : MonoBehaviour
@@ -27,8 +28,6 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
-   
-
 
     public int PlayerHealth
     {
@@ -95,7 +94,15 @@ public class GameManager : MonoBehaviour
     {
         // Implement Title logic here
     }
+    public void HardReset()
+    {
+        Instance = null;
+        Destroy(gameObject);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
 }
+
 public enum GameState
 {
     Title,
