@@ -10,6 +10,7 @@ public class PauseMenu : MonoBehaviour
         if (pauseMenu.activeSelf == false) {
             pauseMenu.SetActive(true);
             Time.timeScale = 0;
+            AudioManager.Instance.Play(AudioManager.SoundType.openMenu);
         }
         else
         {

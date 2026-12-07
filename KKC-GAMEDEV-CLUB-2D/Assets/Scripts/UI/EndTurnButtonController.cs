@@ -19,6 +19,7 @@ public class EndTurnButtonController : MonoBehaviour
         GameManager.Instance.UpdateGameState(GameState.EnemyTurn);
         Handposition.SetActive(false);
         Debug.Log("From button");
+        AudioManager.Instance.Play(AudioManager.SoundType.endButtonClicked);
     }
 
     private void HandleGameStateChanged(GameState state)

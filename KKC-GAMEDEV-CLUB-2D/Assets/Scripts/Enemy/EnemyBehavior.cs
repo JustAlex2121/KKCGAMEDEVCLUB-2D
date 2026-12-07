@@ -13,7 +13,9 @@ public class EnemyBehavior : MonoBehaviour
     private Animator animator;
     private Coroutine turnRoutine;
     private bool ranalready;
-    
+    [SerializeField] private AudioClip snakeite;
+    [SerializeField] private AudioClip takeDamage;
+
 
     void Start()
     {
@@ -75,35 +77,42 @@ public class EnemyBehavior : MonoBehaviour
     }
 
 
+    public void BasicAttack()
+    {
+        Debug.Log(ranalready + " is the value of ranalready");
+
+        if (!ranalready)
+        {
+            Debug.Log("enemy attack ran");
+
+
+            if (health == null)
+            {
+                health = FindFirstObjectByType<Health3>();
+            }
+
+            if (health != null)
+            {
+                health.TakeDamage(attackDamage);
+            }
+
+            ranalready = true;
+        }
+    }
+
     public void TakeDamage(float damage)
     {
         HitPoints -= damage;
+
+        
+
         healthBar.SetHealth(HitPoints, MaxHitPoints);
+
         if (HitPoints <= 0)
         {
             SceneManager.LoadScene("GameOver");
             Destroy(gameObject);
         }
-    }
-
-    public void BasicAttack()
-    {
-        Debug.Log(ranalready + "is the value of ranalready");
-        if (!ranalready)
-        {
-            Debug.Log("enemy attack ran");
-            if (health == null)
-            {
-                health = FindFirstObjectByType<Health3>();
-            }
-            if (health != null)
-            {
-                health.TakeDamage(attackDamage);
-            }
-            //animator?.SetTrigger("SnakeAttackTrigger");
-            ranalready = true;
-        }
-
     }
 
     private void stopturnroutine()

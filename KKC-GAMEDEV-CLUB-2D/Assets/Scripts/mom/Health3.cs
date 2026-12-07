@@ -48,7 +48,7 @@ public class Health3 : MonoBehaviour
         health -= damage;
         if (this.tag == "Player")
         {
-            
+            AudioManager.Instance.Play(AudioManager.SoundType.momDamaged);
         }
         if (health <= 0)
         {

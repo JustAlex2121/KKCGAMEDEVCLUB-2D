@@ -28,7 +28,9 @@ public class UIManager : MonoBehaviour
         _TitlePanel.SetActive(state==GameState.Title);
     }
     public void OnButtonClicked()
-    { GameManager.Instance.UpdateGameState(GameState.PlayerTurn); }
+    { GameManager.Instance.UpdateGameState(GameState.PlayerTurn);
+    AudioManager.Instance.Play(AudioManager.SoundType.startButtonClicked);
+    }
   
 
 }

@@ -1180,6 +1180,8 @@ MonoBehaviour:
   healthBar: {fileID: 1995184809}
   attackDamage: 10
   attackDelay: 2.5
+  snakeite: {fileID: 0}
+  takeDamage: {fileID: 0}
 --- !u!1 &750024791
 GameObject:
   m_ObjectHideFlags: 0
@@ -1792,8 +1794,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1205706651}
-  - component: {fileID: 1205706653}
   - component: {fileID: 1205706652}
+  - component: {fileID: 1205706653}
   m_Layer: 0
   m_Name: Audio Manager
   m_TagString: Untagged
@@ -1829,13 +1831,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 0039d57191c531944a1b64ea91579f7d, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.52
-  m_Pitch: 0.08
+  m_Volume: 0.408
+  m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 103
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -1903,7 +1905,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.754
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -1925,6 +1927,43 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8c15197352361642a572054a5900760, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  AllSounds:
+  - Type: 0
+    Clip: {fileID: 8300000, guid: f38c70b0b64bfbc4dbf264ce8b9eafc0, type: 3}
+    Volume: 0.456
+    Source: {fileID: 0}
+  - Type: 1
+    Clip: {fileID: 8300000, guid: 2300278631b66bb41974e096ac716a1f, type: 3}
+    Volume: 0.488
+    Source: {fileID: 0}
+  - Type: 3
+    Clip: {fileID: 8300000, guid: 572683a0142055646a6d915be26de734, type: 3}
+    Volume: 0.488
+    Source: {fileID: 0}
+  - Type: 2
+    Clip: {fileID: 8300000, guid: 5e26fabeb0af0164eb1dd5d8b409110c, type: 3}
+    Volume: 0.565
+    Source: {fileID: 0}
+  - Type: 4
+    Clip: {fileID: 8300000, guid: c7d41d0f4f40c6447b30df8396f7a1e4, type: 3}
+    Volume: 0.565
+    Source: {fileID: 0}
+  - Type: 5
+    Clip: {fileID: 8300000, guid: ac263a54c52fab347a8d36011f6a232f, type: 3}
+    Volume: 0.403
+    Source: {fileID: 0}
+  - Type: 7
+    Clip: {fileID: 8300000, guid: 7ec87b19a9e78b940aec6ecb2f596eaa, type: 3}
+    Volume: 0.403
+    Source: {fileID: 0}
+  - Type: 9
+    Clip: {fileID: 8300000, guid: 0039d57191c531944a1b64ea91579f7d, type: 3}
+    Volume: 0.403
+    Source: {fileID: 0}
+  - Type: 8
+    Clip: {fileID: 8300000, guid: e3bf424111c12584cbf2d02f0e326591, type: 3}
+    Volume: 0.403
+    Source: {fileID: 0}
 --- !u!1 &1259362564
 GameObject:
   m_ObjectHideFlags: 0
@@ -2046,11 +2085,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7051009784044626425, guid: 5caadb45f2c5048c2a849a12c774ec56, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -803.1747
+      value: -796.22
       objectReference: {fileID: 0}
     - target: {fileID: 7051009784044626425, guid: 5caadb45f2c5048c2a849a12c774ec56, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -398.691
+      value: -398.48
       objectReference: {fileID: 0}
     - target: {fileID: 8058090865031191455, guid: 5caadb45f2c5048c2a849a12c774ec56, type: 3}
       propertyPath: m_Name

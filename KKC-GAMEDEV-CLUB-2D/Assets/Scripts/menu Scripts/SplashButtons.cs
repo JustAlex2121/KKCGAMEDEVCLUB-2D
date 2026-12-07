@@ -5,13 +5,13 @@ public class SplashButton : MonoBehaviour
     
     public void PlayGame()
     {
-        SceneManager.LoadScene("MainScene", LoadSceneMode.Single);
+               SceneManager.LoadScene("MainScene", LoadSceneMode.Single);
     }
     
     
     public void Load()
     {
-        SceneManager.LoadScene("LoadScene", LoadSceneMode.Single);
+        SceneManager.LoadScene("StartMenu", LoadSceneMode.Single);
     }
     public void Settings()
     {

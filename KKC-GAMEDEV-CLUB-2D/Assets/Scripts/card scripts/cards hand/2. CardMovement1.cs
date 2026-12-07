@@ -165,6 +165,7 @@ public class CardMovement: MonoBehaviour, IDragHandler, IPointerDownHandler, IPo
         rectTransform.localPosition = playPosition;
         rectTransform.localRotation = Quaternion.identity;
 
+
         if (!playArrow.activeSelf)
         {
             playArrow.SetActive(true);

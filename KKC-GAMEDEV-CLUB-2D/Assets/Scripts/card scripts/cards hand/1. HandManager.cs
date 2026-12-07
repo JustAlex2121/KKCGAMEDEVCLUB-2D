@@ -60,6 +60,7 @@ private void OnEnable()
     private void StartNewPlayerTurn()
     {
         handTransform.gameObject.SetActive(true);
+        AudioManager.Instance.Play(AudioManager.SoundType.cardDrawn);
 
         for (int i = 0; i < startingHandSize; i++)
         {
